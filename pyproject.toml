@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agy-monitor"
+version = "0.1.0"
+description = "Zero-patch floating HUD monitor for Antigravity session TPS, context window, tokens, and model quotas."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+agy-monitor = "agy_monitor.cli:main"
